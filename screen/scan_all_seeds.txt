@@ -1,0 +1,28 @@
+138 runs of at least 200 numbers; 248 segments (their first and last 150 values, non-constant after differencing)
+randn.bin (1105 seeds, 16000 draws each)
+  1.000  seed 0  position 14200   Supplementary Fig. 1, column 2, tail of 1024 values
+  1.000  seed 0  position 13326   Supplementary Fig. 1, column 2, head of 1024 values
+  1.000  seed 0  position 15376   Supplementary Fig. 1, column 4, head of 1024 values
+  1.000  seed 0  position 15439   Supplementary Fig. 2, column 2, head of 945 values
+  0.703  seed 497  position 13957   Supplementary Fig. 1, column 1, head of 1024 values
+  0.703  seed 497  position 13957   Supplementary Fig. 1, column 3, head of 1024 values
+  0.700  seed 497  position 13961   Supplementary Fig. 1, column 3, tail of 1024 values
+  0.700  seed 497  position 13961   Supplementary Fig. 1, column 1, tail of 1024 values
+legacy_v5normal.bin (1105 seeds, 16000 draws each)
+  0.669  seed 883  position 10739   Supplementary Fig. 1, column 1, tail of 1024 values
+  0.669  seed 883  position 10739   Supplementary Fig. 1, column 3, tail of 1024 values
+  0.665  seed 892  position 10891   Fig. 3, column 1, head of 242 values
+  0.663  seed 743  position 10948   Fig. 4, column 16, head of 1024 values
+  0.660  seed 949  position 1794   Supplementary Fig. 3, column 8, tail of 2942 values
+  0.655  seed 806  position 2504   Supplementary Fig. 3, column 11, tail of 2942 values
+  0.653  seed 2010  position 6949   Supplementary Fig. 1, column 3, head of 1024 values
+  0.653  seed 2010  position 6949   Supplementary Fig. 1, column 1, head of 1024 values
+legacy_v4normal.bin (1105 seeds, 16000 draws each)
+  0.699  seed 455  position 4579   Supplementary Fig. 3, column 11, tail of 2942 values
+  0.667  seed 2016  position 6668   Supplementary Fig. 1, column 1, tail of 1024 values
+  0.667  seed 2016  position 6668   Supplementary Fig. 1, column 3, tail of 1024 values
+  0.658  seed 397  position 11272   Fig. 3, column 1, tail of 242 values
+  0.658  seed 419  position 4312   Supplementary Fig. 1, column 3, head of 1024 values
+  0.658  seed 419  position 4312   Supplementary Fig. 1, column 1, head of 1024 values
+  0.655  seed 171  position 14600   Fig. 4, column 66, head of 1024 values
+  0.654  seed 574  position 4151   Supplementary Fig. 16, column 16, tail of 226 values
